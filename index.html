@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <div id="scrollProgress"></div>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My Love 🤍</title>
+
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <meta name="theme-color" content="#080d1f">
+
+    <meta name="theme-color" content="#080d1f">
+
+    <meta name="description" content="A little universe for my love.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Background -->
+
+    <canvas id="aurora"></canvas>
+
+    <canvas id="particles"></canvas>
+
+    <!-- Loading -->
+
+    <div id="loading">
+
+        <div class="loader">
+
+            <div class="heart">
+
+                🤍
+
+            </div>
+
+            <h2>
+
+                preparing something...
+
+            </h2>
+
+            <p>
+
+                sebentar yaa, ai lagi nyiapin sesuatu buat u.
+
+            </p>
+
+            <div class="bar">
+
+                <span id="progress"></span>
+
+            </div>
+
+            <span id="percent">
+
+                0%
+
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- Intro -->
+
+    <section id="intro">
+
+        <div class="introCard">
+
+            <span>
+
+                for my favorite person
+
+            </span>
+
+            <h1>
+
+                sasa 🤍
+
+            </h1>
+
+            <p>
+
+                ini bukan website yang paling sempurna.
+
+                tapi ai bikin ini dengan rasa sayang yang paling tulus.
+
+            </p>
+
+            <button id="startBtn">
+
+                buka 🤍
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Music -->
+
+    <button id="musicBtn">
+
+        ♪
+
+    </button>
+
+    <audio id="music" loop>
+
+        <source src="music/song.mp3" type="audio/mpeg">
+
+    </audio>
+
+    <!-- Main -->
+
+    <main id="app">
+
+        <!-- ===================================== -->
+        <!-- LOVE WORLD -->
+        <!-- ===================================== -->
+
+        <section class="page" id="loveWorld">
+
+            <div class="glass">
+
+                <span class="miniTitle">
+
+                    welcome 🤍
+
+                </span>
+
+                <h2>
+
+                    halo cantik.
+
+                </h2>
+
+                <p>
+
+                    kalau u lagi buka web ini,
+                    berarti ai pengen ngasih tau kalau
+                    u itu salah satu alasan kenapa hari-hari ai terasa lebih indah.
+
+                </p>
+
+                <p>
+
+                    coba sentuh layar nanti...
+                    bakal ada love particle yang muncul. ✨
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- TIMELINE -->
+        <!-- ===================================== -->
+
+        <section class="page" id="story">
+
+            <div class="glass">
+
+                <span class="miniTitle">
+
+                    our story
+
+                </span>
+
+                <h2>
+
+                    little memories.
+
+                </h2>
+
+                <div id="timeline">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- REASONS -->
+        <!-- ===================================== -->
+
+        <section class="page" id="reasons">
+
+            <div class="glass">
+
+                <span class="miniTitle">
+
+                    kenapa ai sayang u?
+
+                </span>
+
+                <div id="reasonGrid">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- PLAYLIST -->
+        <!-- ===================================== -->
+
+        <section class="page" id="playlist">
+
+            <div class="glass">
+
+                <span class="miniTitle">
+
+                    playlist kita 🎵
+
+                </span>
+
+                <p>
+
+                    lagu-lagu ini selalu ngingetin ai sama u.
+
+                </p>
+
+                <div id="playlistBox">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- MESSAGE -->
+        <!-- ===================================== -->
+
+        <section class="page" id="message">
+
+            <div class="glass">
+
+                <span class="miniTitle">
+
+                    kalau u lagi kangen...
+
+                </span>
+
+                <h2>
+
+                    pencet tombol ini yaa.
+
+                </h2>
+
+                <button id="messageBtn">
+
+                    buka pesan 🤍
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- FEAR -->
+        <!-- ===================================== -->
+
+        <section class="page" id="fear">
+
+            <div class="glass">
+
+                <span class="miniTitle">
+
+                    satu hal...
+
+                </span>
+
+                <h2>
+
+                    yang paling ai takutin.
+
+                </h2>
+
+                <p>
+
+                    jujur ya...
+
+                    ai bukan takut sama jarak.
+
+                    ai bukan takut sama waktu.
+
+                </p>
+
+                <p>
+
+                    ai cuma takut...
+
+                    suatu hari nanti
+                    u nemuin orang yang lebih baik,
+                    terus ai cuma jadi cerita lama.
+
+                    mungkin itu kedengerannya lebay,
+
+                    tapi itu emang yang paling sering ai pikirin.
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- FUTURE -->
+        <!-- ===================================== -->
+
+        <section class="page" id="future">
+
+            <div class="glass">
+
+                <span class="miniTitle">
+
+                    future
+
+                </span>
+
+                <h2>
+
+                    semoga...
+
+                </h2>
+
+                <p>
+
+                    entah nanti kita lagi sibuk sekolah,
+                    kuliah,
+                    kerja,
+                    atau ngejar mimpi masing-masing,
+
+                    ai cuma berharap...
+
+                    kita masih bisa saling milih satu sama lain.
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- END -->
+        <!-- ===================================== -->
+
+        <section class="page" id="ending">
+
+            <div class="glass">
+
+                <h1>
+
+                    thank u 🤍
+
+                </h1>
+
+                <p>
+
+                    makasih yaa...
+
+                    udah hadir di hidup ai.
+
+                    makasih udah bikin hari-hari ai
+                    jadi lebih berwarna.
+
+                    ai harap...
+
+                    web kecil ini bisa bikin u senyum.
+
+                </p>
+
+                <button id="lastBtn">
+
+                    one last thing...
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="credits">
+
+            <h1>Project Complete ✓</h1>
+
+            <p class="thanks">Thank You, Sasa 🤍</p>
+
+            <p class="version">v1.0 • First Build</p>
+
+            <p class="developer">
+                Developed by<br>
+                <span>Rafi Zabdan Akbar</span>
+            </p>
+
+            <div class="line"></div>
+
+            <p class="quote">
+                thank you for being part of my story.
+            </p>
+
+            <div class="heart">♡</div>
+
+            <p class="love">
+                i love you,<br>
+                in the purest way.
+            </p>
+
+            <p class="sign">— rafi</p>
+
+            <p class="footer">
+                made with 🤍<br>
+                html • css • javascript
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- ===================================== -->
+    <!-- POPUP -->
+    <!-- ===================================== -->
+
+    <div id="popup">
+
+        <div class="popupGlass">
+
+            <div class="popupHeart">
+
+                🤍
+
+            </div>
+
+            <h2>
+
+                for u.
+
+            </h2>
+
+            <p id="popupText">
+
+            </p>
+
+            <button id="closePopup">
+
+                tutup
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- ===================================== -->
+    <!-- TOAST -->
+    <!-- ===================================== -->
+
+    <div id="toast">
+
+        <span id="toastMessage">
+
+        </span>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

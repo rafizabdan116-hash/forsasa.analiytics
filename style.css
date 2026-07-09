@@ -1,0 +1,1252 @@
+/* ======================================================
+   FOR MY LOVE
+   STYLE.CSS
+====================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap');
+
+:root{
+
+    --bg:#070b17;
+
+    --bg2:#101b34;
+
+    --white:#ffffff;
+
+    --text:#d8def1;
+
+    --pink:#ff8fc6;
+
+    --pink2:#ffd8ea;
+
+    --glass:rgba(255,255,255,.08);
+
+    --border:rgba(255,255,255,.12);
+
+    --shadow:0 20px 60px rgba(0,0,0,.45);
+
+    --radius:28px;
+
+}
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    -webkit-tap-highlight-color:transparent;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:"Poppins",sans-serif;
+
+    background:linear-gradient(
+        180deg,
+        var(--bg),
+        var(--bg2)
+    );
+
+    color:white;
+
+    overflow-x:hidden;
+
+}
+
+/* ==========================
+   CANVAS
+========================== */
+
+#aurora,
+#particles{
+
+    position:fixed;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+    display:block;
+
+}
+
+#aurora{
+
+    z-index:-3;
+
+}
+
+#particles{
+
+    z-index:-2;
+
+}
+
+/* ==========================
+   APP
+========================== */
+
+#app{
+
+    display:none;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/* ==========================
+   PAGE
+========================== */
+
+.page{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:22px;
+
+}
+
+/* ==========================
+   GLASS
+========================== */
+
+.glass{
+
+    width:min(100%,430px);
+
+    padding:30px 24px;
+
+    border-radius:var(--radius);
+
+    background:var(--glass);
+
+    border:1px solid var(--border);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    box-shadow:var(--shadow);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.glass::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+
+        135deg,
+
+        rgba(255,255,255,.08),
+
+        transparent,
+
+        rgba(255,170,220,.08)
+
+    );
+
+    pointer-events:none;
+
+}
+
+/* ==========================
+   TEXT
+========================== */
+
+.miniTitle{
+
+    display:inline-block;
+
+    margin-bottom:14px;
+
+    color:var(--pink2);
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    font-size:.8rem;
+
+}
+
+.glass h1{
+
+    font-family:"Great Vibes",cursive;
+
+    font-size:4rem;
+
+    margin-bottom:18px;
+
+}
+
+.glass h2{
+
+    font-size:2rem;
+
+    margin-bottom:18px;
+
+    line-height:1.4;
+
+}
+
+.glass p{
+
+    color:var(--text);
+
+    line-height:1.9;
+
+    margin-bottom:14px;
+
+}
+
+/* ======================================================
+   LOADING
+====================================================== */
+
+#loading{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+    radial-gradient(circle at top,#243763 0%,transparent 45%),
+    linear-gradient(180deg,#05070d,#070b17);
+
+    z-index:99999;
+
+    transition:.8s;
+
+}
+
+.loader{
+
+    width:min(90%,360px);
+
+    padding:34px;
+
+    text-align:center;
+
+    border-radius:28px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(22px);
+
+    box-shadow:0 25px 70px rgba(0,0,0,.45);
+
+}
+
+.heart{
+
+    font-size:3.6rem;
+
+    margin-bottom:16px;
+
+}
+
+.loader h2{
+
+    margin-bottom:12px;
+
+}
+
+.loader p{
+
+    color:var(--text);
+
+    margin-bottom:22px;
+
+}
+
+.bar{
+
+    width:100%;
+
+    height:9px;
+
+    border-radius:999px;
+
+    background:rgba(255,255,255,.08);
+
+    overflow:hidden;
+
+}
+
+#progress{
+
+    display:block;
+
+    width:0;
+
+    height:100%;
+
+    border-radius:999px;
+
+    background:linear-gradient(
+        90deg,
+        #ff8fc6,
+        white,
+        #ff8fc6
+    );
+
+}
+
+#percent{
+
+    display:block;
+
+    margin-top:12px;
+
+    color:var(--pink2);
+
+}
+
+/* ======================================================
+   INTRO
+====================================================== */
+
+#intro{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+    z-index:9000;
+
+    transition:.8s;
+
+    background:
+    radial-gradient(circle at top,#243763 0%,transparent 45%),
+    linear-gradient(180deg,#05070d,#070b17);
+
+}
+
+.introCard{
+
+    width:min(100%,420px);
+
+    text-align:center;
+
+    background:rgba(255,255,255,.06);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:28px;
+
+    padding:35px;
+
+    backdrop-filter:blur(18px);
+
+}
+
+.introCard span{
+
+    display:block;
+
+    letter-spacing:3px;
+
+    color:var(--pink2);
+
+    text-transform:uppercase;
+
+    margin-bottom:10px;
+
+}
+
+.introCard h1{
+
+    font-family:"Great Vibes",cursive;
+
+    font-size:5rem;
+
+    font-weight:400;
+
+    margin-bottom:12px;
+
+}
+
+.introCard p{
+
+    margin-bottom:28px;
+
+}
+
+button{
+
+    border:none;
+
+    cursor:pointer;
+
+    font-family:inherit;
+
+    transition:.3s;
+
+}
+
+button:active{
+
+    transform:scale(.96);
+
+}
+
+#startBtn,
+#messageBtn,
+#lastBtn,
+#closePopup{
+
+    width:190px;
+
+    height:56px;
+
+    border-radius:999px;
+
+    color:white;
+
+    background:linear-gradient(
+        135deg,
+        #ff8fc6,
+        #ffcfe5
+    );
+
+    box-shadow:0 12px 35px rgba(255,120,180,.25);
+
+}
+
+/* ======================================================
+   MUSIC
+====================================================== */
+
+#musicBtn{
+
+    position:fixed;
+
+    right:18px;
+
+    bottom:18px;
+
+    width:56px;
+
+    height:56px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(16px);
+
+    font-size:1.2rem;
+
+    z-index:999;
+
+}
+
+#musicBtn.playing{
+
+    animation:spin 8s linear infinite;
+
+}
+
+/* ======================================================
+   TIMELINE
+====================================================== */
+
+#timeline{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    margin-top:24px;
+
+}
+
+.timelineItem{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:18px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.timelineItem::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-120%;
+
+    left:-160%;
+
+    width:70%;
+
+    height:320%;
+
+    background:linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        rgba(255,255,255,.22),
+
+        transparent
+
+    );
+
+    transform:rotate(25deg);
+
+    transition:.7s;
+
+}
+
+.timelineItem:hover,
+.timelineItem:active{
+
+    transform:translateY(-6px) scale(1.02);
+
+    border-color:rgba(255,180,220,.35);
+
+    box-shadow:
+        0 0 25px rgba(255,143,198,.18),
+        0 10px 30px rgba(0,0,0,.25);
+
+}
+
+.timelineItem:hover::before,
+.timelineItem:active::before{
+
+    left:170%;
+
+}
+
+.timelineItem>*{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/* ======================================================
+   REASON CARD
+====================================================== */
+
+#reasonGrid{
+
+    display:grid;
+
+    gap:16px;
+
+    margin-top:24px;
+
+}
+
+.reasonCard{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:18px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.reasonCard::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-120%;
+
+    left:-160%;
+
+    width:70%;
+
+    height:320%;
+
+    background:linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        rgba(255,255,255,.22),
+
+        transparent
+
+    );
+
+    transform:rotate(25deg);
+
+    transition:.7s;
+
+}
+
+.reasonCard:hover,
+.reasonCard:active{
+
+    transform:translateY(-6px) scale(1.02);
+
+    border-color:rgba(255,180,220,.35);
+
+    box-shadow:
+        0 0 25px rgba(255,143,198,.18),
+        0 10px 30px rgba(0,0,0,.25);
+
+}
+
+.reasonCard:hover::before,
+.reasonCard:active::before{
+
+    left:170%;
+
+}
+
+.reasonCard>*{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/* ======================================================
+   PLAYLIST
+====================================================== */
+
+#playlistBox{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:14px;
+
+    margin-top:22px;
+
+}
+
+.songCard{
+
+    padding:16px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+/* ======================================================
+   POPUP
+====================================================== */
+
+#popup{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(0,0,0,.55);
+
+    backdrop-filter:blur(10px);
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.4s;
+
+    z-index:99999;
+
+}
+
+#popup.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+.popupGlass{
+
+    width:min(90%,360px);
+
+    padding:30px;
+
+    text-align:center;
+
+    border-radius:28px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(20px);
+
+    animation:popup .35s ease;
+
+}
+
+.popupHeart{
+
+    font-size:3rem;
+
+    margin-bottom:16px;
+
+}
+
+/* ======================================================
+   TOAST
+====================================================== */
+
+#toast{
+
+    position:fixed;
+
+    left:50%;
+
+    bottom:90px;
+
+    transform:translateX(-50%) translateY(20px);
+
+    padding:14px 22px;
+
+    border-radius:999px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(16px);
+
+    opacity:0;
+
+    transition:.35s;
+
+    z-index:99999;
+
+}
+
+#toast.show{
+
+    opacity:1;
+
+    transform:translateX(-50%) translateY(0);
+
+}
+
+/* ======================================================
+   RESPONSIVE
+====================================================== */
+
+@media(max-width:480px){
+
+    .glass{
+
+        width:100%;
+
+        padding:26px 20px;
+
+    }
+
+    .glass h1{
+
+        font-size:3.5rem;
+
+    }
+
+    .glass h2{
+
+        font-size:1.7rem;
+
+    }
+
+    .glass p{
+
+        font-size:.94rem;
+
+    }
+
+}
+
+/* ======================================================
+   ANIMATION
+====================================================== */
+
+@keyframes heartbeat{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+}
+
+@keyframes spin{
+
+    from{
+
+        transform:rotate(0);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+@keyframes popup{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.8);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* ==========================
+   PLAYLIST CARD
+========================== */
+
+.songCard{
+
+    position:relative;
+
+    overflow:hidden;
+
+    margin-top:14px;
+
+    padding:18px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(14px);
+
+    -webkit-backdrop-filter:blur(14px);
+
+    cursor:pointer;
+
+    transition:
+        transform .28s ease,
+        box-shadow .28s ease,
+        border-color .28s ease,
+        background .28s ease;
+
+}
+
+.songCard::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-120%;
+
+    left:-50%;
+
+    width:55%;
+
+    height:260%;
+
+    background:linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        rgba(255,255,255,.18),
+
+        transparent
+
+    );
+
+    transform:rotate(25deg);
+
+    transition:.8s;
+
+    pointer-events:none;
+
+}
+
+.songCard:hover{
+
+    transform:translateY(-6px) scale(1.02);
+
+    background:rgba(255,255,255,.08);
+
+    border-color:rgba(255,170,220,.45);
+
+    box-shadow:
+        0 0 22px rgba(255,170,220,.22),
+        0 16px 35px rgba(0,0,0,.28);
+
+}
+
+.songCard:hover::before{
+
+    left:140%;
+
+}
+
+.songCard:active{
+
+    transform:scale(.97);
+
+    border-color:#ff9fcf;
+
+    box-shadow:
+        0 0 28px rgba(255,170,220,.45);
+
+}
+
+.songCard:active::before{
+
+    left:140%;
+
+}
+
+.songTitle{
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    color:#fff;
+
+    transition:.3s;
+
+}
+
+.songArtist{
+
+    margin-top:7px;
+
+    font-size:.9rem;
+
+    color:#d8def1;
+
+    transition:.3s;
+
+}
+
+.songCard:hover .songTitle{
+
+    color:#ffd6ea;
+
+}
+
+.songCard:hover .songArtist{
+
+    color:white;
+
+}
+
+/* ==========================
+   CREDITS
+========================== */
+
+.credits{
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:120px 25px 80px;
+
+}
+
+.credits h1{
+
+    font-size:42px;
+
+    color:#fff;
+
+    margin-bottom:18px;
+
+}
+
+.thanks{
+
+    color:#ffd8ea;
+
+    font-size:22px;
+
+    margin-bottom:10px;
+
+}
+
+.version{
+
+    color:#f3a9c8;
+
+    margin-bottom:25px;
+
+}
+
+.developer{
+
+    color:#bfc7d8;
+
+    line-height:1.8;
+
+}
+
+.developer span{
+
+    color:white;
+
+    font-weight:600;
+
+}
+
+.line{
+
+    width:120px;
+
+    height:1px;
+
+    background:rgba(255,255,255,.3);
+
+    margin:30px 0;
+
+}
+
+.quote{
+
+    font-style:italic;
+
+    color:white;
+
+    font-size:24px;
+
+    line-height:1.8;
+
+}
+
+.heart{
+
+    font-size:28px;
+
+    margin:20px 0;
+
+    color:#ffd8ea;
+
+}
+
+.love{
+
+    color:white;
+
+    font-size:28px;
+
+    line-height:1.7;
+
+}
+
+.sign{
+
+    margin-top:18px;
+
+    color:#bfc7d8;
+
+    font-size:18px;
+
+}
+
+.footer{
+
+    margin-top:80px;
+
+    color:rgba(255,255,255,.55);
+
+    font-size:13px;
+
+    line-height:1.8;
+
+}
+
+/* ==========================
+   SCROLL PROGRESS
+========================== */
+
+#scrollProgress{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:0%;
+
+    height:3px;
+
+    background:linear-gradient(
+        90deg,
+        #ffffff,
+        #ffd6ea,
+        #9dd8ff
+    );
+
+    box-shadow:
+        0 0 12px rgba(255,255,255,.6);
+
+    z-index:99999;
+
+    transition:width .1s linear;
+
+}
+
+/* ==========================
+   NIGHT SKY MODE
+========================== */
+
+body.night{
+
+    filter:
+        brightness(.88)
+        saturate(1.1);
+
+}
+
+body.night::after{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    background:radial-gradient(
+
+        circle at top,
+
+        rgba(90,120,255,.08),
+
+        rgba(0,0,0,.22)
+
+    );
+
+    pointer-events:none;
+
+    z-index:-1;
+
+}
